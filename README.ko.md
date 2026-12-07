@@ -59,6 +59,10 @@ Xcode 명령어 도구가 필요합니다.
 
 `build/LoopIt.app`을 응용 프로그램 폴더로 복사하세요. `./test.sh`로 테스트를 돌립니다. 테스트는 실제로 F13, F16, Shift와 마우스 이동을 보내니 도는 동안에는 키보드를 치지 마세요.
 
+## 라이선스
+
+[MIT](LICENSE)
+
 ---
 
 [Claude Code](https://claude.com/claude-code)와 함께 만들었습니다.

@@ -59,6 +59,10 @@ You need the Xcode command line tools.
 
 Copy `build/LoopIt.app` to your Applications folder. `./test.sh` runs the tests; they send real F13, F16, Shift and mouse-move input, so don't type while they run.
 
+## License
+
+[MIT](LICENSE)
+
 ---
 
 Built with [Claude Code](https://claude.com/claude-code).
