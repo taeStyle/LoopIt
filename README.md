@@ -2,6 +2,8 @@
 
 **English** | [한국어](README.ko.md)
 
+**Website:** [itchworks.net/en/loopit](https://itchworks.net/en/loopit)
+
 A macOS app that records what you do with the keyboard and mouse once, then plays it back as many times as you like. Press F8 to record, F9 to play.
 
 <img src="docs/screen-en.png" width="420" alt="LoopIt window: Record and Play buttons, a list of recordings, and options for repeat count, pause between runs, time limit and stopping when you touch the keyboard or mouse">

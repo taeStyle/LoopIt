@@ -2,6 +2,8 @@
 
 [English](README.md) | **한국어**
 
+**소개 페이지:** [itchworks.net/loopit](https://itchworks.net/loopit)
+
 키보드와 마우스로 한 일을 한 번 기록해 두면 원하는 만큼 다시 해 주는 macOS 앱입니다. F8로 기록하고 F9로 재생합니다.
 
 <img src="docs/screen-ko.png" width="420" alt="루프잇 창: 기록·재생 버튼, 기록 목록, 반복 횟수·반복 사이 쉬기·전체 시간 제한·직접 입력하면 멈추기 옵션">
