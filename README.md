@@ -47,7 +47,7 @@ You need an Apple Silicon Mac with macOS 14 or later. So far it has only been te
 
 ## Privacy
 
-LoopIt only records while you are recording. Recordings are saved on your Mac in `~/Library/Application Support/LoopIt`, and LoopIt has no network features, so nothing is sent anywhere. macOS blocks what you type into password fields, so it isn't recorded.
+LoopIt only records while you are recording. Recordings are saved on your Mac in `~/Library/Application Support/LoopIt`, and LoopIt sends nothing anywhere (it uses the internet only to check for new versions). macOS blocks what you type into password fields, so it isn't recorded.
 
 ## Build it yourself
 
