@@ -41,7 +41,7 @@ LoopIt follows your Mac's language: Korean on a Korean Mac, English everywhere e
 
 You need an Apple Silicon Mac with macOS 14 or later. So far it has only been tested on macOS 27.
 
-1. Download the zip file from [Releases](https://github.com/taeStyle/LoopIt/releases/latest), unzip it, and move `LoopIt.app` to your Applications folder.
+1. Download the DMG file from [Releases](https://github.com/taeStyle/LoopIt/releases/latest), open it, and drag `LoopIt.app` to the Applications folder. From then on the app tells you when a new version is out and can update itself.
 2. Open the app. It isn't signed with an Apple certificate, so macOS may block it. If it does, go to **System Settings → Privacy & Security** and click **Open Anyway**.
 3. Click **Turn On** in the window and allow LoopIt under **System Settings → Privacy & Security → Accessibility**. macOS requires this for any app that reads or sends keyboard and mouse input.
 

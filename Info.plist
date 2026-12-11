@@ -22,14 +22,20 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>1.0</string>
+	<string>1.1</string>
 	<key>CFBundleVersion</key>
-	<string>1</string>
+	<string>2</string>
 	<key>LSMinimumSystemVersion</key>
 	<string>14.0</string>
 	<key>NSHighResolutionCapable</key>
 	<true/>
 	<key>NSHumanReadableCopyright</key>
 	<string>ITchworks</string>
+	<key>SUEnableAutomaticChecks</key>
+	<true/>
+	<key>SUFeedURL</key>
+	<string>https://itchworks.net/appcast/loopit.xml</string>
+	<key>SUPublicEDKey</key>
+	<string>dxkYRjxsW+pNEqg5Rd80WgDgp6BwhuZqtzyMOjLiABc=</string>
 </dict>
 </plist>

@@ -41,7 +41,7 @@
 
 Apple Silicon 맥과 macOS 14 이상이 필요합니다. 지금까지는 macOS 27에서만 시험했습니다.
 
-1. [릴리스](https://github.com/taeStyle/LoopIt/releases/latest)에서 zip 파일을 받아 압축을 풀고, `LoopIt.app`을 응용 프로그램 폴더로 옮깁니다.
+1. [릴리스](https://github.com/taeStyle/LoopIt/releases/latest)에서 DMG 파일을 받아 열고, `LoopIt.app`을 응용 프로그램 폴더로 끌어다 놓습니다. 그다음부터는 새 버전이 나오면 앱이 알려 주고 스스로 업데이트합니다.
 2. 앱을 엽니다. Apple 인증서로 서명하지 않아서 macOS가 막을 수 있습니다. 그때는 **시스템 설정 → 개인정보 보호 및 보안**에서 **그래도 열기**를 누릅니다.
 3. 창의 **권한 켜기**를 누르고 **시스템 설정 → 개인정보 보호 및 보안 → 손쉬운 사용**에서 LoopIt을 켭니다. 키보드와 마우스 입력을 읽고 보내는 앱은 macOS가 이 권한을 꼭 요구합니다.
 

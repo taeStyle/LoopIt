@@ -236,8 +236,10 @@ struct Row: View {
 @main struct MainApp: App {
     @StateObject private var model = Model()
     @AppStorage(Lang.key) private var language = Lang.auto.rawValue
+    init() { Updates.start() }
     var body: some Scene {
         Window(appName, id: "main") { ContentView(m: model).id(language) }.defaultSize(width: 480, height: 580)
+            .commands { CommandGroup(after: .appInfo) { Button(Updates.title) { Updates.check() } } }
         Settings { LanguageSettings().id(language) }
     }
 }

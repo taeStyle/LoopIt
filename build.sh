@@ -2,6 +2,8 @@
 # build/<앱 이름>.app 을 만든다. 이름은 Core.swift 의 appName 과 Info.plist 에서 정한다.
 set -e
 cd "${0:A:h}"
+source ./sign.sh
+fetch_sparkle
 NAME=$(/usr/libexec/PlistBuddy -c "Print CFBundleName" Info.plist)
 FLAGS=(-O -swift-version 5 -suppress-warnings -target arm64-apple-macosx14.0 -parse-as-library)
 A="build/$NAME.app"
@@ -19,6 +21,6 @@ rm -rf "$A"
 mkdir -p "$A/Contents/MacOS" "$A/Contents/Resources"
 cp Info.plist "$A/Contents/"
 cp build/AppIcon.icns "$A/Contents/Resources/"
-swiftc $FLAGS Lang.swift Core.swift App.swift -o "$A/Contents/MacOS/$NAME"
-codesign --force --sign - "$A"
+swiftc $FLAGS Lang.swift Core.swift App.swift Updates.swift $SPARKLE_FLAGS -o "$A/Contents/MacOS/$NAME"
+embed_and_sign "$A"
 echo "built $A"
